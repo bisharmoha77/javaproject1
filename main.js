@@ -174,6 +174,20 @@ addInfo('University', 'Jamhuuriya university technology and science');
 addInfo('Address', 'Mogadishu, Somalia');
 addInfo('Email', 'axmedmohamed464@gmail.com');
 
+const addLink = (label, url) => {
+    const item = el('div', infoBox, 'info-item');
+    el('div', item, 'info-label', label);
+    const val = el('div', item, 'info-value', '');
+    const a = el('a', val, '', url);
+    a.href = url;
+    a.target = '_blank';
+    a.style.color = '#fff';
+    a.style.textDecoration = 'underline';
+};
+
+addLink('Final Project', 'http://www.chromeexperiments.com/');
+addLink('My GitHub', 'https://github.com/bisharmoha77');
+
 // Assignments Section
 const assign = el('section', main, ''); assign.id = 'sec-assignments';
 el('h1', assign, '', 'Interactive Assignments');
